@@ -1,0 +1,12 @@
+# Dependencias y compilación de Front-End
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+
+# Archivos subidos en pruebas locales
+backend/api/uploads/usuarios/*
+!backend/api/uploads/usuarios/.gitkeep
+backend/api/uploads/contactos/*
+!backend/api/uploads/contactos/.gitkeep
+
