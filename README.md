@@ -89,7 +89,7 @@ Proyecto Final de **Programación Web**: aplicación web desacoplada para la ges
 | `POST` | `/api/auth/logout.php` | `application/json` + Token | Invalida el token en base de datos |
 | `GET` | `/api/contactos/listar.php` | Bearer Token | Lista contactos del usuario |
 | `GET` | `/api/contactos/detalle.php?id=1` | Query + Token | Obtiene detalle de un contacto |
-| `POST` | `/api/contactos/crear.php` | `multipart/form-data` + Token | Crea un contacto (`nombre`, `telefono`, `foto` obligatorios) |
+| `POST` | `/api/contactos/crear.php` | `multipart/form-data` + Token | Crea un contacto (`nombre` y `telefono` obligatorios; `foto` opcional) |
 | `POST` | `/api/contactos/actualizar.php` | `multipart/form-data` + Token | Actualiza un contacto existente |
 | `POST` | `/api/contactos/eliminar.php` | `application/json` + Token | Elimina un contacto propio |
 

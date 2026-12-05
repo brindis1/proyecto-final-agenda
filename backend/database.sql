@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS contactos (
     email VARCHAR(120) NULL,
     direccion VARCHAR(255) NULL,
     notas TEXT NULL,
-    foto VARCHAR(255) NOT NULL,
+    foto VARCHAR(255) NOT NULL DEFAULT '',
     fecha_creacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     INDEX idx_contactos_usuario_id (usuario_id),
     CONSTRAINT fk_contactos_usuario

@@ -47,7 +47,7 @@ function onFileChange(event) {
     return;
   }
 
-  const error = validarImagen(file, { obligatorio: !isEditMode.value });
+  const error = validarImagen(file, { obligatorio: false });
   if (error) {
     fotoFile.value = null;
     event.target.value = '';
@@ -90,7 +90,7 @@ async function handleSubmit() {
   const error = validarContactoFormulario({
     ...form,
     fotoFile: fotoFile.value,
-    requireFoto: !isEditMode.value
+    requireFoto: false
   });
 
   if (error) {
@@ -185,7 +185,7 @@ onBeforeUnmount(() => {
         />
         <div class="avatar-upload__meta">
           <label for="contacto-foto" class="btn btn--secondary btn--sm">
-            {{ isEditMode ? 'Cambiar fotografía (opcional)' : 'Seleccionar fotografía *' }}
+            {{ isEditMode ? 'Cambiar fotografía (opcional)' : 'Seleccionar fotografía (opcional)' }}
           </label>
           <input
             id="contacto-foto"

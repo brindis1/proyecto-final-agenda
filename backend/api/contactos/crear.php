@@ -18,23 +18,19 @@ if (!$validacion['ok']) {
     ]);
 }
 
-if (!isset($_FILES['foto']) || $_FILES['foto']['error'] === UPLOAD_ERR_NO_FILE) {
-    jsonResponse([
-        'success' => false,
-        'message' => 'La fotografía del contacto es obligatoria.'
-    ]);
-}
-
-$subida = procesarSubidaImagen($_FILES['foto'], 'contactos');
-if (!$subida['ok']) {
-    jsonResponse([
-        'success' => false,
-        'message' => $subida['message']
-    ]);
-}
-
 $datos = $validacion['datos'];
-$fotoUrl = $subida['url'];
+$fotoUrl = '';
+
+if (isset($_FILES['foto']) && $_FILES['foto']['error'] !== UPLOAD_ERR_NO_FILE) {
+    $subida = procesarSubidaImagen($_FILES['foto'], 'contactos');
+    if (!$subida['ok']) {
+        jsonResponse([
+            'success' => false,
+            'message' => $subida['message']
+        ]);
+    }
+    $fotoUrl = $subida['url'];
+}
 
 try {
     $stmt = $pdo->prepare(
