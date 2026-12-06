@@ -2,16 +2,6 @@
 
 Proyecto Final de **Programación Web**: aplicación web desacoplada para la gestión personal de contactos con autenticación mediante token propietario en base de datos, carga de imágenes y aislamiento de datos por usuario.
 
-## Integrantes y Roles
-
-> Actualiza esta sección con los nombres reales de los integrantes del equipo y sus cuentas de GitHub.
-
-| Integrante | Rol | Responsabilidades |
-| --- | --- | --- |
-| Integrante 1 | Back-End & Base de Datos | Esquema MySQL, PDO, autenticación por token, endpoints PHP y publicación en hosting |
-| Integrante 2 | Front-End Core & Auth | Configuración de Vue 3, Router, Pinia, `config.json`, login, registro y perfil |
-| Integrante 3 | Front-End Contactos & UI | Vistas CRUD de contactos, carga de imágenes, validaciones y publicación en GitHub Pages |
-
 ## Arquitectura del Monorepo
 
 ```text
@@ -56,29 +46,6 @@ Proyecto Final de **Programación Web**: aplicación web desacoplada para la ges
 - Confirmación previa antes de eliminar contactos.
 
 ## Puesta en Marcha
-
-### 1. Base de Datos y Back-End
-1. Crea la base de datos ejecutando `backend/database.sql` en MySQL o MariaDB.
-2. Configura las variables de entorno `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASS` en tu hosting/servidor, o ajusta los valores por defecto en `backend/api/config/database.php`.
-3. Sube la carpeta `backend/` a tu hosting PHP o VPS (por ejemplo AlwaysData, AwardSpace, Railway o Render) asegurando permisos de escritura en `backend/api/uploads/usuarios/` y `backend/api/uploads/contactos/`.
-
-### 2. Front-End
-1. Edita `frontend/public/config.json` con la URL pública real de tu API:
-   ```json
-   {
-     "API_URL": "https://tu-dominio.alwaysdata.net/api"
-   }
-   ```
-2. Instala dependencias y ejecuta en desarrollo o compila para producción:
-   ```bash
-   cd frontend
-   npm install
-   npm run dev
-   npm run build
-   ```
-3. Publica en **GitHub Pages** usando el flujo automático incluido en `.github/workflows/deploy-frontend.yml`:
-   - En GitHub, entra a **Settings → Pages → Build and deployment → Source** y selecciona **GitHub Actions**.
-   - Cada `git push` a `master` o `main` compilará `frontend/` y publicará `frontend/dist/` automáticamente en `https://brindis1.github.io/proyecto-final-agenda/`.
 
 ## Endpoints del API
 
