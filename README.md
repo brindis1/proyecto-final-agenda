@@ -76,7 +76,9 @@ Proyecto Final de **Programación Web**: aplicación web desacoplada para la ges
    npm run dev
    npm run build
    ```
-3. Publica el contenido generado en `frontend/dist/` en **GitHub Pages** (por ejemplo mediante GitHub Actions o rama `gh-pages`).
+3. Publica en **GitHub Pages** usando el flujo automático incluido en `.github/workflows/deploy-frontend.yml`:
+   - En GitHub, entra a **Settings → Pages → Build and deployment → Source** y selecciona **GitHub Actions**.
+   - Cada `git push` a `master` o `main` compilará `frontend/` y publicará `frontend/dist/` automáticamente en `https://brindis1.github.io/proyecto-final-agenda/`.
 
 ## Endpoints del API
 
